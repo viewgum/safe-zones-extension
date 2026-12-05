@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "ViewGum Safe Zones for Short Videos",
+  "short_name": "ViewGum Safe Zones",
+  "version": "1.0.0",
+  "description": "See what TikTok, Instagram Reels, YouTube Shorts and Facebook Reels cover on a vertical video or image on any page.",
+  "homepage_url": "https://viewgum.com/safe-zones",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "Show safe zones",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png"
+    }
+  },
+  "permissions": ["activeTab", "scripting"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "safe-zones@viewgum.com",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  }
+}

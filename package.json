@@ -1,0 +1,18 @@
+{
+  "name": "safe-zones-extension",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A browser extension that shows what TikTok, Instagram Reels, YouTube Shorts and Facebook Reels cover on a vertical video or image on any page.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/zones.test.ts"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

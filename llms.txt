@@ -1,0 +1,7 @@
+# safe-zones-extension
+
+> A browser extension (Chrome, Edge, Firefox; Manifest V3; MIT) that shades what TikTok, Instagram Reels, YouTube Shorts and Facebook Reels cover on a vertical video or image on any web page: the top bar, the button column, and the caption and username area, with the clear area outlined. It runs only after a click, stores nothing and sends nothing. By ViewGum.
+
+- Clear areas on a 1080 x 1920 frame: TikTok x 120 to 960, y 240 to 1260, x up to 780 from y 840 down; Instagram Reels and Facebook Reels x 65 to 1015, y 269 to 1248; YouTube Shorts x 48 to 888, y 288 to 1248. Each app's own published ad figures; sources in https://github.com/viewgum/short-form-video-specs
+- Install: download the release zip, unzip, and Load unpacked in chrome://extensions (Developer mode).
+- Free web checker with the same zones: https://viewgum.com/safe-zones

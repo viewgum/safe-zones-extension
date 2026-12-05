@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ViewGum Safe Zones</title>
+<link rel="stylesheet" href="popup.css">
+<script src="popup.js" defer></script>
+</head>
+<body>
+<header>
+  <picture>
+    <source srcset="lockup-dark.svg" media="(prefers-color-scheme: dark)">
+    <img src="lockup-light.svg" alt="ViewGum" height="32">
+  </picture>
+  <h1>Safe zones</h1>
+</header>
+<label class="switch"><input type="checkbox" id="on" role="switch"> Show on this page</label>
+<fieldset id="platforms"><legend>Platform</legend></fieldset>
+<p id="problem" hidden>Safe zones can't run on this page. Open a web page with a video or image.</p>
+<a href="https://viewgum.com/tools?utm_source=chrome-extension" target="_blank" rel="noopener">More free video tools at viewgum.com</a>
+</body>
+</html>
