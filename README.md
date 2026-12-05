@@ -10,7 +10,7 @@ view. For Chrome, Edge and Firefox (desktop), Manifest V3.
 ## Install from this repository
 
 1. Download `safe-zones-extension-1.0.0.zip` from the
-   [latest release](https://github.com/viewgum/safe-zones-extension/releases/latest) and unzip it into a folder you keep.
+   [releases page](https://github.com/viewgum/safe-zones-extension/releases) and unzip it into a folder you keep.
 2. Chrome or Edge: open `chrome://extensions` (or `edge://extensions`), switch on Developer mode, click **Load unpacked** and pick
    that folder. Firefox: open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on** and pick `manifest.json`
    in that folder (it stays until Firefox restarts).
